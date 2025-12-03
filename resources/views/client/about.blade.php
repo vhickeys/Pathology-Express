@@ -33,9 +33,7 @@
                     <div class="about-us-images">
                         <!-- About Us Img Start -->
                         <div class="about-us-img-1">
-                            <figure class="image-anime">
-                                <img src="{{ asset('client/images/about-us-img-1.jpg') }}" alt="{{ config('app.name') }}">
-                            </figure>
+                            <img class="image-anime rounded-4" src="{{ asset('client/images/about-us-img-1.jpg') }}" alt="{{ config('app.name') }}">
                         </div>
                         <!-- About Us Img End -->
                     </div>
@@ -50,7 +48,8 @@
                             <h2 class="wow fadeInUp" data-wow-delay="0.2s"> Redefining Diagnostic Access <span>Across
                                     Africa</span></h2>
                             <p class="wow fadeInUp" data-wow-delay="0.4s">In today’s fast-evolving healthcare landscape,
-                                access, speed, and precision are no longer luxuries, they’re expectations. <br><br> Pathology
+                                access, speed, and precision are no longer luxuries, they’re expectations. <br><br>
+                                Pathology
                                 Express (PE) is a revolutionary digital platform designed to meet those expectations by
                                 transforming how medical laboratory and pathology services are accessed, delivered, and
                                 experienced across Africa.</p>
@@ -87,7 +86,8 @@
                     <!-- Section Title Start -->
                     <div class="section-title">
                         <h3 class="wow fadeInUp">Why Pathology Express Matters</h3>
-                        <h2 class="wow fadeInUp" data-wow-delay="0.25s"> Built for Africa, <span>Ready for the World</span></h2>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s"> Built for Africa, <span>Ready for the World</span>
+                        </h2>
                     </div>
                     <!-- Section Title End -->
                 </div>
@@ -95,7 +95,8 @@
                 <div class="col-lg-5">
                     <!-- Section Btn Start -->
                     <div class="section-btn wow fadeInUp" data-wow-delay="0.5s">
-                        <a href="https://healthpassport.africa/auth/register?access=enrollees" class="btn-default">Order a Test</a>
+                        <a href="https://healthpassport.africa/auth/register?access=enrollees" class="btn-default">Order a
+                            Test</a>
                     </div>
                     <!-- Section Btn End -->
                 </div>
@@ -105,7 +106,7 @@
                 <div class="col-lg-6">
                     <!-- Our Approach Content Start -->
                     <div class="our-approach-content">
-                        
+
 
                         <!-- Mission Vision Item Start -->
                         <div class="mission-vision-list">
@@ -120,7 +121,8 @@
 
                                         <div class="mission-vision-content">
                                             <h3>For Health Pros</h3>
-                                            <p>PE streamlines diagnostics, reduces administrative burden, and enhances clinical decision-making through real-time access to results.</p>
+                                            <p>PE streamlines diagnostics, reduces administrative burden, and enhances
+                                                clinical decision-making through real-time access to results.</p>
                                         </div>
                                     </div>
                                     <!-- Mission Vision Item End -->
@@ -136,7 +138,8 @@
 
                                         <div class="mission-vision-content">
                                             <h3>For Patients</h3>
-                                            <p>PE offers freedom of choice, faster turnaround times, and a personalized diagnostic journey that fits their lifestyle and location.</p>
+                                            <p>PE offers freedom of choice, faster turnaround times, and a personalized
+                                                diagnostic journey that fits their lifestyle and location.</p>
                                         </div>
                                     </div>
                                     <!-- Mission Vision Item End -->
@@ -152,7 +155,8 @@
 
                                         <div class="mission-vision-content">
                                             <h3>For Labs and Pathology Centres</h3>
-                                            <p>PE increases visibility, optimizes capacity utilization, and opens new revenue streams through shared access and referrals.</p>
+                                            <p>PE increases visibility, optimizes capacity utilization, and opens new
+                                                revenue streams through shared access and referrals.</p>
                                         </div>
                                     </div>
                                     <!-- Our Value Item End -->
@@ -163,7 +167,8 @@
 
                         <!-- Our Approch Content Footer Start -->
                         <div class="our-approach-content-footer wow fadeInUp" data-wow-delay="0.8s">
-                            <a href="https://healthpassport.africa/auth/register?access=enrollees" class="btn-default">Test Ordering Made Easy. <u>Order a Test Now!</u> </a>
+                            <a href="https://healthpassport.africa/auth/register?access=enrollees" class="btn-default">Test
+                                Ordering Made Easy. <u>Order a Test Now!</u> </a>
                         </div>
                         <!-- Our Approch Content Footer End -->
                     </div>

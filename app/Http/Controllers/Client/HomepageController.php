@@ -19,4 +19,12 @@ class HomepageController extends Controller
     {
         return view("client.why-pe");
     }
+    public function services()
+    {
+        return view("client.services");
+    }
+    public function partners()
+    {
+        return view("client.partners");
+    }
 }
