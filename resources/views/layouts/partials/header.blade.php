@@ -2,7 +2,8 @@
 <div class="preloader">
     <div class="loading-container">
         <div class="loading"></div>
-        <div id="loading-icon"><img src="{{ asset('client/images/loader.svg') }}" alt="{{ config('app.name') }}">
+        <div id="loading-icon"><img src="{{ asset('client/images/pathology-express-logo.png') }}"
+                alt="{{ config('app.name') }}">
         </div>
     </div>
 </div>
@@ -15,7 +16,7 @@
             <div class="container-fluid">
                 <!-- Logo Start -->
                 <a class="navbar-brand" href="{{ route('homepage') }}l">
-                    <img src="{{ asset('client/images/logo.svg') }}" alt="Logo">
+                    <img src="{{ asset('client/images/pathology-express-logo.png') }}" width="50" alt="{{ config('app.name') }}">
                 </a>
                 <!-- Logo End -->
 
@@ -26,7 +27,8 @@
                             <li class="nav-item"><a class="nav-link {{ Route::is('homepage') ? 'active' : '' }}"
                                     href="{{ route('homepage') }}">Home</a></li>
 
-                            <li class="nav-item submenu"><a class="nav-link {{ Route::is('about', 'why.pe') ? 'active' : '' }}"
+                            <li class="nav-item submenu"><a
+                                    class="nav-link {{ Route::is('about', 'why.pe') ? 'active' : '' }}"
                                     href="javascript:void(0)">About Us</a>
                                 <ul>
                                     <li class="nav-item"><a class="nav-link {{ Route::is('about') ? 'active' : '' }}"

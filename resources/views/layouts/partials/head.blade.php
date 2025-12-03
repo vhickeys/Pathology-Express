@@ -9,7 +9,10 @@
     <!-- Page Title -->
     <title>@yield('title', 'Pathology Express') | {{ config('app.name') }}</title>
     <!-- Favicon Icon -->
-    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('client/images/favicon/apple-touch-icon.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('client/images/favicon/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('client/images/favicon/favicon-16x16.png') }}">
+    <link rel="manifest" href="{{ asset('client/images/favicon/site.webmanifest') }}">
     <!-- Google Fonts Css-->
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
